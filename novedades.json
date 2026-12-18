@@ -41,6 +41,19 @@
       "hasta": "2027-02-28",
       "mensaje": "Desde 2027, quienes están en RESICO pueden pagar como IVA el 7% de lo que cobran sin IVA, en lugar del IVA cobrado menos el de sus gastos. Conviene sobre todo cuando se tienen pocos gastos con IVA. Si se elige, hay que avisar al SAT dentro de los 30 días después del primer cobro del año.",
       "aplica": {"regimenes": ["626"]}
+    },
+    {
+      "id": "resico-2027-01-efirma-buzon",
+      "fecha": "2025-12-28",
+      "urgencia": "enero",
+      "titulo": "Desde el 1 de enero, en RESICO necesitas e.firma y buzón tributario",
+      "texto": "El SAT había aplazado este requisito para las personas físicas en RESICO. El plazo termina el 31 de diciembre de 2026.",
+      "que_hacer": "Antes del 31 de diciembre, revisa que la e.firma esté vigente y que el buzón tenga correo y celular confirmados.",
+      "fuente": {"nombre": "SAT, RMF 2026, transitorio Décimo Quinto (DOF 28 dic 2025)", "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/rmf/RMF_2026-DOF-28122025.pdf"},
+      "hasta": "2027-01-31",
+      "mensaje": "Desde el 1 de enero de 2027, las personas físicas en RESICO deben tener e.firma vigente y buzón tributario habilitado. Conviene revisarlo antes del 31 de diciembre.",
+      "pedir": "revisar que su e.firma esté vigente y confirmar su correo y celular en el buzón tributario.",
+      "aplica": {"regimenes": ["626"], "persona": "fisica"}
     }
   ]
 }
